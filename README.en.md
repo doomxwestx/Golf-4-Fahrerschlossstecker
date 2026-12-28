@@ -62,3 +62,5 @@ Fit gauge | Shroud | Twin clips
 **Author** · Marian · Model license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 This GitHub repository includes detailed dimensions, printing and assembly instructions, editable CAD files and a 3D overview of six prototypes.
+
+[Printables](https://www.printables.com/model/1984659-golf-4-fahrerschlossstecker-2-polig) · [Cults3D](https://cults3d.com/de/modell-3d/werkzeuge/golf-4-fahrerschlossstecker-2-polig)

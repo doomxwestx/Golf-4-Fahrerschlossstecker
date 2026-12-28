@@ -62,3 +62,5 @@ Passprobe | Schutzhaube | Doppelsteg
 **Autor** · Marian · Modelllizenz [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 Hier auf GitHub findest du die ausführliche Dokumentation mit Maßen, Druck- und Montagehinweisen, bearbeitbaren CAD-Dateien und sechs Prototypen in 3D.
+
+[Printables](https://www.printables.com/model/1984659-golf-4-fahrerschlossstecker-2-polig) · [Cults3D](https://cults3d.com/de/modell-3d/werkzeuge/golf-4-fahrerschlossstecker-2-polig)
