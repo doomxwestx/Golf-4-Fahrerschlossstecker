@@ -1,0 +1,9 @@
+Stand der Erprobung
+
+Die Fotos zeigen die Außenform und die Position der Raststege am Schloss. Außenmaße, Rastpunkte und Pinpositionen sind unverändert. Im Inneren sitzen die Kabeltüllen in zwei runden Aufnahmen mit je 5,35 mm Durchmesser und 5,50 mm Tiefe. Dahinter beginnen die rechteckigen Kontaktkanäle. Der Mittelsteg ist an der schmalsten Stelle 0,35 mm dick. In der Slicer-Vorschau auf eine durchgängige Druckbahn achten.
+
+An einem einzelnen, ausgebauten Schloss wurde der mechanische Sitz erprobt. Die genaue Schlossnummer ist unbekannt. Die Fotos zeigen eine Passprobe. Aus den Kabelfarben lässt sich keine Anschlussbelegung ableiten.
+
+Es liegen keine Prüfungen zu elektrischer Kontaktsicherheit, Zugentlastung, Feuchtigkeit, Temperaturwechseln, Vibration oder Dauerhaltbarkeit vor. Ein gelockerter Kontakt oder eindringende Feuchtigkeit kann zu Fehlfunktionen führen. Die Bezeichnung „Dichtung“ beschreibt den vorgesehenen Zweck. Eine Dichtwirkung ist nicht nachgewiesen.
+
+Nur zur mechanischen Passprobe am ausgebauten, stromlosen Schloss vorgesehen. Keine Freigabe für den Einsatz im Straßenverkehr. Vor einer Verwendung im Fahrzeug die Eignung für das konkrete Schloss, die elektrische Verbindung und die sichere Funktion durch einen Kfz-Fachbetrieb prüfen lassen. Bei unklarer Zuordnung, Beschädigung oder unsicherem Sitz nicht verwenden.

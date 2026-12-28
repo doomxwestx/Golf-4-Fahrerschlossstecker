@@ -1,0 +1,72 @@
+Golf 4 Fahrerschlossstecker
+
+Die Fotos zeigen die Außenform und die Position der Raststege am Schloss. Außenmaße, Rastpunkte und Pinpositionen sind unverändert. Im Inneren sitzen die Kabeltüllen in zwei runden Aufnahmen mit je 5,35 mm Durchmesser und 5,50 mm Tiefe. Dahinter beginnen die rechteckigen Kontaktkanäle. Der Mittelsteg ist an der schmalsten Stelle 0,35 mm dick. In der Slicer-Vorschau auf eine durchgängige Druckbahn achten.
+
+Stand der Erprobung
+
+An einem einzelnen, ausgebauten Schloss wurde der mechanische Sitz erprobt. Die genaue Schlossnummer ist unbekannt. Die Fotos zeigen eine Passprobe. Aus den Kabelfarben lässt sich keine Anschlussbelegung ableiten.
+
+Es liegen keine Prüfungen zu elektrischer Kontaktsicherheit, Zugentlastung, Feuchtigkeit, Temperaturwechseln, Vibration oder Dauerhaltbarkeit vor. Ein gelockerter Kontakt oder eindringende Feuchtigkeit kann zu Fehlfunktionen führen. Die Bezeichnung „Dichtung“ beschreibt den vorgesehenen Zweck. Eine Dichtwirkung ist nicht nachgewiesen.
+
+Nur zur mechanischen Passprobe am ausgebauten, stromlosen Schloss vorgesehen. Keine Freigabe für den Einsatz im Straßenverkehr. Vor einer Verwendung im Fahrzeug die Eignung für das konkrete Schloss, die elektrische Verbindung und die sichere Funktion durch einen Kfz-Fachbetrieb prüfen lassen. Bei unklarer Zuordnung, Beschädigung oder unsicherem Sitz nicht verwenden.
+
+Getestete Drucker
+
+Anycubic Kobra X · PETG
+Gehäuse, beide Raststege und Klebeplatte wurden auf dem Anycubic Kobra X
+mit 0,4-mm-Düse und 0,24 mm Schichthöhe gedruckt.
+
+Creality Ender-3 V3 SE · TPU
+Der Dichtring wurde auf dem Creality Ender-3 V3 SE mit 0,4-mm-Düse gedruckt.
+Für den Ender die Datei STL/Dichtung_TPU_111.stl mit dem passenden
+Druckerprofil slicen. Beim Test lagen die Düsentemperatur bei 220 °C,
+die Betttemperatur bei 45 °C, die Druckgeschwindigkeit bei 20 mm/s
+und die Schichthöhe bei 0,16 mm.
+
+Druckprojekte für den Anycubic Kobra X
+Golf4_Gesamt.3mf in Anycubic Slicer Next als Projekt öffnen, damit die
+Materialzuordnung erhalten bleibt. Alle fünf Teile sind einzeln beweglich.
+Druckerprofil für Anycubic Kobra X mit 0,4-mm-Düse und texturierter PEI-Platte.
+
+Platte 1 • PETG
+Gehäuse V25, Steg A und B sowie Klebeplatte. Die Stege sind identisch.
+0,24 mm Schichthöhe, Gehäuse aufrecht, Stege flach, Klebeplatte flach.
+Normale Stützen am Gehäuse und an den Stegen. Ca. 26 min und 4,59 g.
+
+Platte 2 • TPU
+Eine Dichtung mit 1,11 mm Wand und 4,35 mm Höhe.
+Anycubic TPU 95A, 0,16 mm Schichthöhe nach der ersten Lage, ohne Stützen.
+Ca. 3 min und 0,20 g. Filament 2 ist ausschließlich der Dichtung zugewiesen.
+Vor dem Druck das Material und den zum TPU passenden Einzug prüfen.
+Die Härte des auf dem Ender-3 V3 SE verwendeten TPU ist unbekannt.
+
+Golf4_PETG.3mf und Golf4_TPU.3mf enthalten die beiden Druckplatten
+als separate Projekte für den Kobra X.
+
+Montage
+Die Klebeplatte vor der Konfektionierung über die beiden Kabel schieben.
+Ihre beiden Bohrungen haben 2,8 mm Durchmesser. Die ebene Seite zeigt zum Gehäuse.
+Stützreste aus beiden Führungen entfernen. Die beiden Stege von entgegengesetzten
+Seiten einschieben. Dichtung auf dem umlaufenden Sitz montieren. Sitz der Kontakte,
+Tüllen und beider Rastfenster vor dem Verkleben prüfen. Klebstoff von Kontakten,
+Dichtflächen und beweglichen Teilen fernhalten.
+
+Bearbeiten
+STEP/Golf4_Montage.step enthält fünf getrennte Volumenkörper in Einbaulage.
+Fusion kann die STEP-Körper direkt bearbeiten. Es gibt keine native Fusion-Zeitleiste.
+Für Änderungen an Einzelteilen liegen separate STEP-Dateien und OpenSCAD-Quellen bei.
+Die STEP-Dichtung ist entspannt dargestellt. Ihr Innensitz hat gegenüber dem
+Gehäuse 0,02 mm radiales Übermaß zur elastischen Montage. Für den Nachdruck
+die STL- oder 3MF-Dateien verwenden. Alle Maße in mm.
+
+Einsatzbereich
+Privater Nachbau für einen zweipoligen Anschluss am Fahrertürschloss eines Golf 4.
+Die Passprobe bezieht sich auf ein einzelnes Schloss. Vor einer Übernahme die
+Anschlussform und die Position der Rastnasen vergleichen. Metallkontakte, Kabel
+und einzelne Kabeltüllen sind keine Druckteile. Eine Prüfung auf Wasserdichtheit,
+Zugfestigkeit oder Dauerhaltbarkeit liegt nicht vor.
+
+Zusatzprofil Golf4_PETG_016.3mf
+Die vier PETG-Teile in 0,16 mm High Quality als optionale Variante für feinere
+Schrägen. Im Slicer geprüft, ca. 36 min und 4,60 g. Das Standardprojekt bleibt
+bei 0,24 mm für PETG. Für beide Varianten ist nur ein Ring erforderlich.

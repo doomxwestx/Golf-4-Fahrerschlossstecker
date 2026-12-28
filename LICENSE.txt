@@ -1,0 +1,20 @@
+Golf 4 – Fahrertürschlossstecker / Driver door lock connector
+Autor / Author: Marian
+SPDX-License-Identifier: CC-BY-NC-SA-4.0
+
+Marian stellt die eigenen 3D-Modelle einschließlich CAD-Konstruktionen und
+der Modellgeometrie in den Druckprojekten unter die Creative-Commons-Lizenz
+Namensnennung – Nicht kommerziell – Weitergabe unter gleichen Bedingungen 4.0 International.
+Bei Weitergabe Marian nennen, die Lizenz verlinken und Änderungen kenntlich machen.
+Veröffentlichte Bearbeitungen unter denselben Bedingungen weitergeben.
+
+Marian licenses the original 3D models, including CAD designs and model geometry
+in print projects, under Creative Commons Attribution-NonCommercial-ShareAlike
+4.0 International. When sharing, credit Marian, link the license and indicate
+changes. Share adaptations under the same terms.
+
+Ausgenommen / Excluded: Fotos / photos, Viewer-Software / viewer software,
+Druckerprofile / printer profiles, Inhalte Dritter / third-party materials.
+
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode

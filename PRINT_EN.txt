@@ -1,0 +1,20 @@
+The photos show the exterior and clip positions on the lock. The outer dimensions, latch points and pin positions remain unchanged. Inside, each circular wire seal pocket is 5.35 mm in diameter and 5.50 mm deep. The rectangular contact channels start behind the pockets. The divider narrows to 0.35 mm. Check for a continuous extrusion in the slicer preview.
+
+Golf Mk4 driver’s door lock connector
+
+Mechanical fit check only. One lock was tested off the vehicle. Its exact part number is unknown. The photos do not establish the electrical pinout. Contact reliability, strain relief, sealing, vibration, temperature cycling and service life have not been verified. Loose contacts and moisture can cause malfunctions. No road-use approval. Have a qualified automotive professional verify compatibility, wiring and operation before vehicle use. Do not use damaged, loose or unidentified parts.
+
+Tested printers
+The housing, both clips and the rear plate were printed in PETG on an Anycubic Kobra X with a 0.4 mm nozzle and 0.24 mm layers.
+The TPU seal was printed on a Creality Ender-3 V3 SE with a 0.4 mm nozzle at 220 °C nozzle temperature, 45 °C bed temperature, 0.16 mm layer height and 20 mm/s. For the Ender, slice STL/Dichtung_TPU_111.stl with the matching printer profile.
+
+Anycubic Kobra X print projects
+Open Golf4_Gesamt.3mf as a project in Anycubic Slicer Next for a Kobra X with a 0.4 mm nozzle. Plate 1 uses PETG. Plate 2 uses TPU. Print the plates separately. Check the actual spool, feed path and printer settings before printing.
+Golf4_PETG.3mf uses 0.24 mm layers. Golf4_PETG_016.3mf is a finer alternative verified in the slicer only. Print one set. Set the housing upright with the cable end on the bed. The two identical sliding clips lie flat. Use normal supports for the housing and clips. Print the 1.60 mm rear plate flat without supports.
+Golf4_TPU.3mf contains the seal with a 1.11 mm wall and two raised lips. Print one ring flat without supports. The Kobra profile uses TPU 95A. Hardness of the test spool was not confirmed.
+
+Mechanical fit check
+With the lock removed and unpowered, check the socket and both latch locations. Slide the rear plate onto the wires before fitting the terminals. Its flat side faces the housing. Remove support remnants. Insert the clips from opposite sides and fit the seal in its groove. Check both latch windows, the terminals and wire seals before securing the rear plate. Keep adhesive away from contacts, seals and moving parts. The plate is not a tested strain relief.
+
+Editing
+STEP/Golf4_Montage.step contains five separate solids in assembly position with no native Fusion timeline. The relaxed seal has 0.02 mm radial interference. Individual STEP and OpenSCAD sources are included. Units are millimetres. Use STL files for printing on other machines.

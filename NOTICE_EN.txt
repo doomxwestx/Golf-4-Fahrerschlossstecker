@@ -1,0 +1,5 @@
+The photos show the exterior and clip positions on the lock. The outer dimensions, latch points and pin positions remain unchanged. Inside, each circular wire seal pocket is 5.35 mm in diameter and 5.50 mm deep. The rectangular contact channels start behind the pockets. The divider narrows to 0.35 mm. Check for a continuous extrusion in the slicer preview.
+
+Golf Mk4 driver’s door lock connector
+
+Mechanical fit check only. One lock was tested off the vehicle. Its exact part number is unknown. The photos do not establish the electrical pinout. Contact reliability, strain relief, sealing, vibration, temperature cycling and service life have not been verified. Loose contacts and moisture can cause malfunctions. No road-use approval. Have a qualified automotive professional verify compatibility, wiring and operation before vehicle use. Do not use damaged, loose or unidentified parts.
